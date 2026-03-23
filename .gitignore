@@ -1,0 +1,62 @@
+# --- Build outputs ---
+build/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.a
+*.o
+*.obj
+Testing/
+
+# User-specific CMake (may contain machine paths)
+CMakeUserPresets.json
+
+# If generated at repo root (often symlinks from build; leaks absolute paths)
+/compile_commands.json
+
+# --- Secrets and credentials (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*credentials*
+secrets/
+.secrets/
+
+# --- Local / private data ---
+# NAS hex dumps and captures: keep only synthetic samples in tracked files.
+# Use ignored names for anything from a real network or with subscriber content.
+nas_s1ap.local.txt
+nas_ngap.local.txt
+local-*.txt
+*_private.hex
+*_capture.hex
+captures/
+scratch/
+tmp/
+
+# --- IDE / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+*.bak
+
+# General
+.*/
+
+# --- Local-only tooling ---
+scripts/
